@@ -1,0 +1,18 @@
+
+# Spring Boot build files
+target/
+
+# Eclipse files
+.classpath
+.project
+.settings/
+
+# Local database configuration
+src/main/resources/application.properties
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
