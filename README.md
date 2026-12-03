@@ -1,3 +1,9 @@
+# 🚀 Live Demo
+
+**Student Mark Management System:**  
+🌐 [Click here to access the live application](http://student-mark-management-system-production-ef3b1f25.up.railway.app/)
+
+---
 # 🎓 Student Mark Management System
 
 A full-stack web application developed using **Java Spring Boot, MySQL, HTML, CSS, Bootstrap and JavaScript** to manage student examination records efficiently.
