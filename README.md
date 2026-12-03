@@ -5,6 +5,22 @@ A full-stack web application developed using **Java Spring Boot, MySQL, HTML, CS
 The Student Mark Management System provides an easy-to-use interface for adding, viewing, updating, deleting and analysing student marks. It helps manage academic records, calculate performance statistics and generate useful reports.
 
 ---
+Display them in this section:
+
+### Dashboard
+![Student Mark Management Dashboard](screenshots/dashboard.png)
+
+### Add Student Marks
+![Add Student Marks](screenshots/add-student.png)
+
+### Student Records
+![Student Records Report](screenshots/student-records.png)
+
+### Edit Student Marks
+![Edit Student Marks](screenshots/edit-student.png)
+
+### Academic Reports
+![Academic Reports](screenshots/reports.png)
 
 ## 📌 Table of Contents
 
@@ -536,22 +552,7 @@ screenshots/
 └── reports.png
 ```
 
-Display them in this section:
 
-### Dashboard
-![Student Mark Management Dashboard](screenshots/dashboard.png)
-
-### Add Student Marks
-![Add Student Marks](screenshots/add-student.png)
-
-### Student Records
-![Student Records Report](screenshots/student-records.png)
-
-### Edit Student Marks
-![Edit Student Marks](screenshots/edit-student.png)
-
-### Academic Reports
-![Academic Reports](screenshots/reports.png)
 
 ---
 
