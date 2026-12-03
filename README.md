@@ -9,18 +9,30 @@ Display them in this section:
 
 ### Dashboard
 ![Student Mark Management Dashboard](screenshots/dashboard.png)
+<img width="1897" height="920" alt="Screenshot 2026-12-03 141606" src="https://github.com/user-attachments/assets/39bbfe64-12cb-48c7-a7d9-c89d9f1a2659" />
+
 
 ### Add Student Marks
 ![Add Student Marks](screenshots/add-student.png)
+<img width="1897" height="1015" alt="Screenshot 2026-12-03 141420" src="https://github.com/user-attachments/assets/352d8d22-8e57-40c4-b3c2-201f966e09a1" />
+
+
 
 ### Student Records
 ![Student Records Report](screenshots/student-records.png)
+<img width="1776" height="772" alt="Screenshot 2026-12-03 141403" src="https://github.com/user-attachments/assets/c2efcaca-9e3a-4f02-9409-e84eed537da6" />
+
+
 
 ### Edit Student Marks
 ![Edit Student Marks](screenshots/edit-student.png)
+<img width="1917" height="985" alt="Screenshot 2026-12-03 141443" src="https://github.com/user-attachments/assets/57b60fa8-b407-4b9e-9e30-6582fb9ff090" />
+
 
 ### Academic Reports
 ![Academic Reports](screenshots/reports.png)
+<img width="1901" height="1011" alt="Screenshot 2026-12-03 141353" src="https://github.com/user-attachments/assets/47bbb628-402a-450a-ae6d-fc80abb73bb5" />
+
 
 ## 📌 Table of Contents
 
